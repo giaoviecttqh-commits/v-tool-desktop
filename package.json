@@ -1,0 +1,26 @@
+{
+  "name": "v-tool-desktop",
+  "version": "1.0.0",
+  "author": "V-Tool",
+  "description": "V-Tool Desktop Packaging Suite for Microsoft Store (Multi-App Electron + MSIX/AppX Builder)",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "prepare:icons": "node scripts/generate-icons.mjs",
+    "dev:office-pdf": "node scripts/build-app.mjs office-pdf dev",
+    "dev:office-pdf:local": "node scripts/build-app.mjs office-pdf dev-local",
+    "build:office-pdf:store": "node scripts/build-app.mjs office-pdf appx",
+    "build:office-pdf:exe": "node scripts/build-app.mjs office-pdf nsis",
+    "build:office-pdf:all": "node scripts/build-app.mjs office-pdf all",
+    "build:office-pdf:linux": "node scripts/build-app.mjs office-pdf linux",
+    "build:office-pdf:mac": "node scripts/build-app.mjs office-pdf mac",
+    "build:image-qr:store": "node scripts/build-app.mjs image-qr appx",
+    "build:dev-lookup:store": "node scripts/build-app.mjs dev-lookup appx"
+  },
+  "devDependencies": {
+    "electron": "^35.1.5",
+    "electron-builder": "^26.0.12",
+    "png-to-ico": "^2.1.8",
+    "sharp": "^0.34.1"
+  }
+}

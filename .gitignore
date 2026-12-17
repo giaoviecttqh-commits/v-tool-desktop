@@ -1,0 +1,5 @@
+node_modules/
+dist/
+build/store-assets/
+electron/active-app.json
+electron-builder.generated.json

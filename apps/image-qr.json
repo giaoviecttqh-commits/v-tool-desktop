@@ -1,0 +1,25 @@
+{
+  "packId": "image-qr",
+  "appId": "vn.io.vtool.imageqr",
+  "productName": "V-Tool Image QR",
+  "displayName": "V-Tool Image & QR",
+  "description": "Chỉnh sửa ảnh, nén ảnh hàng loạt, tách nền ảnh AI, tạo mã QR VietQR và soi mã QR/Barcode an toàn.",
+  "version": "1.0.0",
+  "baseUrl": "https://vtool.io.vn",
+  "startPath": "/store/image-qr",
+  "privacyUrl": "https://vtool.io.vn/chinh-sach-bao-mat",
+  "supportUrl": "https://vtool.io.vn/lien-he",
+  "store": {
+    "identityName": "VTool.ImageQRStudio",
+    "publisher": "CN=00000000-0000-0000-0000-000000000000",
+    "publisherDisplayName": "V-Tool",
+    "applicationId": "VToolImageQR"
+  },
+  "tools": [
+    { "slug": "xu-ly-anh", "label": "Xử lý ảnh" },
+    { "slug": "nen-anh-hang-loat", "label": "Nén ảnh hàng loạt" },
+    { "slug": "tach-nen-anh-tu-dong", "label": "Tách nền ảnh AI" },
+    { "slug": "tao-ma-qr", "label": "Tạo mã QR đa năng" },
+    { "slug": "kiem-tra-qr-barcode-link", "label": "Soi QR, Mã vạch & Metadata" }
+  ]
+}

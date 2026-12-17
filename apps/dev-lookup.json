@@ -1,0 +1,23 @@
+{
+  "packId": "dev-lookup",
+  "appId": "vn.io.vtool.devlookup",
+  "productName": "V-Tool Dev Utilities",
+  "displayName": "V-Tool Dev & Utilities",
+  "description": "Định dạng JSON/Base64/JWT/Diff và tra cứu nhanh Địa chỉ sáp nhập, Mức phạt giao thông.",
+  "version": "1.0.0",
+  "baseUrl": "https://vtool.io.vn",
+  "startPath": "/store/dev-lookup",
+  "privacyUrl": "https://vtool.io.vn/chinh-sach-bao-mat",
+  "supportUrl": "https://vtool.io.vn/lien-he",
+  "store": {
+    "identityName": "VTool.DevUtilities",
+    "publisher": "CN=00000000-0000-0000-0000-000000000000",
+    "publisherDisplayName": "V-Tool",
+    "applicationId": "VToolDevUtilities"
+  },
+  "tools": [
+    { "slug": "dinh-dang-json-dev", "label": "JSON / Base64 / JWT / Diff" },
+    { "slug": "tra-cuu-sap-nhap-dia-chi", "label": "Tra cứu Địa chỉ Sáp nhập" },
+    { "slug": "tra-cuu-muc-phat-giao-thong", "label": "Tra cứu Phạt Giao Thông 168" }
+  ]
+}

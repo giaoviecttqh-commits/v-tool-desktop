@@ -1,0 +1,28 @@
+{
+  "packId": "office-pdf",
+  "appId": "vn.io.vtool.officepdf",
+  "productName": "V-Tool QR PDF Office",
+  "displayName": "V-Tool QR PDF & Office",
+  "description": "Bộ công cụ xử lý PDF, Tách nền chữ ký, Kiểm tra chữ ký số PDF, OCR trích xuất chữ, Scan tài liệu PDF, Tạo CV/Hóa đơn và Tạo mã QR đa năng (VietQR, Wi-Fi, vCard).",
+  "version": "1.0.0",
+  "baseUrl": "https://vtool.io.vn",
+  "startPath": "/store/office-pdf",
+  "privacyUrl": "https://vtool.io.vn/chinh-sach-bao-mat",
+  "supportUrl": "https://vtool.io.vn/lien-he",
+  "store": {
+    "storeId": "9NQZMTMZ4G02",
+    "identityName": "V-Tool.V-ToolQRPDFOffice",
+    "publisher": "CN=1A491ABB-B4D8-4A1F-91EA-D7B2071E3CBD",
+    "publisherDisplayName": "V-Tool",
+    "applicationId": "VToolQRPDFOffice"
+  },
+  "tools": [
+    { "slug": "xu-ly-pdf", "label": "Xử lý PDF (Word/Excel/Ghép/Tách)" },
+    { "slug": "tach-nen-chu-ky", "label": "Tách nền & Tạo chữ ký PNG" },
+    { "slug": "kiem-tra-chu-ky-so-pdf", "label": "Kiểm tra chữ ký số PDF" },
+    { "slug": "ocr-trich-xuat-chu", "label": "OCR Trích xuất chữ" },
+    { "slug": "scan-tai-lieu-pdf", "label": "Scan tài liệu PDF" },
+    { "slug": "tao-cv-hoa-don-pdf", "label": "Tạo CV / Hóa đơn PDF" },
+    { "slug": "tao-ma-qr", "label": "Tạo mã QR đa năng" }
+  ]
+}
