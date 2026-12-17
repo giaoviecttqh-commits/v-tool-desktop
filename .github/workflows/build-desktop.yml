@@ -37,6 +37,8 @@ jobs:
         run: npm ci
 
       - name: Build installer package
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
         run: npm run ${{ matrix.script }}
 
       - name: Upload build artifacts

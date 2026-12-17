@@ -19,10 +19,12 @@ const activeAppPath = path.join(rootDir, "electron", "active-app.json");
 fs.writeFileSync(activeAppPath, JSON.stringify(appConfig, null, 2), "utf8");
 
 function runBin(cmd, args, envExtra = {}) {
-  const res = spawnSync(cmd, args, {
+  const isWin = process.platform === "win32";
+  const bin = isWin && cmd === "npx" ? "npx.cmd" : cmd;
+  const res = spawnSync(bin, args, {
     cwd: rootDir,
     stdio: "inherit",
-    shell: true,
+    shell: isWin,
     env: { ...process.env, ...envExtra },
   });
   if (res.status !== 0) {
@@ -88,8 +90,8 @@ const builderConfig = {
     target: ["dmg"],
     icon: "build/icon.png",
     category: "public.app-category.productivity",
-    identity: null,
   },
+  publish: null,
   appx: {
     applicationId: appConfig.store.applicationId,
     identityName: appConfig.store.identityName,
@@ -115,11 +117,17 @@ fs.writeFileSync(generatedConfigPath, JSON.stringify(builderConfig, null, 2), "u
 
 if (isLinux) {
   console.log(`Building ${appConfig.displayName} (Linux AppImage + deb) -> dist/${packId}`);
-  runBin("npx", ["electron-builder", "--linux", "--config", "electron-builder.generated.json"]);
+  runBin("npx", ["electron-builder", "--linux", "--publish", "never", "--config", "electron-builder.generated.json"], {
+    CSC_IDENTITY_AUTO_DISCOVERY: "false",
+  });
 } else if (isMac) {
   console.log(`Building ${appConfig.displayName} (macOS dmg) -> dist/${packId}`);
-  runBin("npx", ["electron-builder", "--mac", "--config", "electron-builder.generated.json"]);
+  runBin("npx", ["electron-builder", "--mac", "--publish", "never", "--config", "electron-builder.generated.json"], {
+    CSC_IDENTITY_AUTO_DISCOVERY: "false",
+  });
 } else {
   console.log(`Building ${appConfig.displayName} (${targets.join(", ")}) -> dist/${packId}`);
-  runBin("npx", ["electron-builder", "--win", "--config", "electron-builder.generated.json"]);
+  runBin("npx", ["electron-builder", "--win", "--publish", "never", "--config", "electron-builder.generated.json"], {
+    CSC_IDENTITY_AUTO_DISCOVERY: "false",
+  });
 }
